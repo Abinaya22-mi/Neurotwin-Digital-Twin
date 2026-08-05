@@ -1,0 +1,182 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d0" for="edge" attr.name="weight" attr.type="double" />
+  <graph edgedefault="undirected">
+    <node id="DHDH" />
+    <node id="AKR1C2" />
+    <node id="MPO" />
+    <node id="SELE" />
+    <node id="CSF3" />
+    <node id="F3" />
+    <node id="PRTN3" />
+    <node id="ELANE" />
+    <node id="CD38" />
+    <node id="EGR1" />
+    <node id="RRAD" />
+    <node id="VGF" />
+    <node id="MCHR1" />
+    <node id="SST" />
+    <node id="SCG2" />
+    <node id="DNAJB1" />
+    <node id="HSPB3" />
+    <node id="FKBP5" />
+    <node id="HSPA1A" />
+    <node id="SLC38A2" />
+    <node id="SCN11A" />
+    <node id="TRPA1" />
+    <node id="TAC1" />
+    <node id="SGO1" />
+    <node id="CCNA2" />
+    <node id="PLK4" />
+    <node id="GNRH1" />
+    <node id="CRH" />
+    <node id="PROK2" />
+    <node id="ADCYAP1" />
+    <node id="KCNE2" />
+    <node id="KCNE5" />
+    <node id="CXCR1" />
+    <node id="CXCR2" />
+    <node id="HSPB7" />
+    <node id="SERPINF2" />
+    <node id="RRM2" />
+    <node id="UHRF1" />
+    <node id="ALOX15B" />
+    <node id="ALOX12B" />
+    <node id="CLDN9" />
+    <node id="TJP3" />
+    <node id="TSHR" />
+    <node id="ADORA2A" />
+    <edge source="DHDH" target="AKR1C2">
+      <data key="d0">0.912</data>
+    </edge>
+    <edge source="MPO" target="SELE">
+      <data key="d0">0.743</data>
+    </edge>
+    <edge source="MPO" target="CSF3">
+      <data key="d0">0.744</data>
+    </edge>
+    <edge source="MPO" target="F3">
+      <data key="d0">0.76</data>
+    </edge>
+    <edge source="MPO" target="PRTN3">
+      <data key="d0">0.999</data>
+    </edge>
+    <edge source="MPO" target="ELANE">
+      <data key="d0">0.999</data>
+    </edge>
+    <edge source="SELE" target="CSF3">
+      <data key="d0">0.716</data>
+    </edge>
+    <edge source="SELE" target="F3">
+      <data key="d0">0.723</data>
+    </edge>
+    <edge source="CSF3" target="CD38">
+      <data key="d0">0.792</data>
+    </edge>
+    <edge source="CSF3" target="ELANE">
+      <data key="d0">0.807</data>
+    </edge>
+    <edge source="F3" target="EGR1">
+      <data key="d0">0.861</data>
+    </edge>
+    <edge source="F3" target="SERPINF2">
+      <data key="d0">0.764</data>
+    </edge>
+    <edge source="PRTN3" target="ELANE">
+      <data key="d0">0.997</data>
+    </edge>
+    <edge source="ELANE" target="SERPINF2">
+      <data key="d0">0.826</data>
+    </edge>
+    <edge source="EGR1" target="RRAD">
+      <data key="d0">0.803</data>
+    </edge>
+    <edge source="EGR1" target="VGF">
+      <data key="d0">0.836</data>
+    </edge>
+    <edge source="VGF" target="SCG2">
+      <data key="d0">0.73</data>
+    </edge>
+    <edge source="MCHR1" target="SST">
+      <data key="d0">0.747</data>
+    </edge>
+    <edge source="SST" target="GNRH1">
+      <data key="d0">0.723</data>
+    </edge>
+    <edge source="SST" target="CRH">
+      <data key="d0">0.873</data>
+    </edge>
+    <edge source="SST" target="TAC1">
+      <data key="d0">0.968</data>
+    </edge>
+    <edge source="DNAJB1" target="HSPB3">
+      <data key="d0">0.775</data>
+    </edge>
+    <edge source="DNAJB1" target="FKBP5">
+      <data key="d0">0.936</data>
+    </edge>
+    <edge source="DNAJB1" target="HSPA1A">
+      <data key="d0">0.989</data>
+    </edge>
+    <edge source="HSPB3" target="HSPB7">
+      <data key="d0">0.768</data>
+    </edge>
+    <edge source="HSPB3" target="HSPA1A">
+      <data key="d0">0.771</data>
+    </edge>
+    <edge source="SLC38A2" target="SCN11A">
+      <data key="d0">0.765</data>
+    </edge>
+    <edge source="TRPA1" target="TAC1">
+      <data key="d0">0.786</data>
+    </edge>
+    <edge source="TAC1" target="CRH">
+      <data key="d0">0.733</data>
+    </edge>
+    <edge source="TAC1" target="ADCYAP1">
+      <data key="d0">0.722</data>
+    </edge>
+    <edge source="SGO1" target="CCNA2">
+      <data key="d0">0.785</data>
+    </edge>
+    <edge source="CCNA2" target="PLK4">
+      <data key="d0">0.929</data>
+    </edge>
+    <edge source="CCNA2" target="RRM2">
+      <data key="d0">0.939</data>
+    </edge>
+    <edge source="CCNA2" target="UHRF1">
+      <data key="d0">0.742</data>
+    </edge>
+    <edge source="GNRH1" target="CRH">
+      <data key="d0">0.712</data>
+    </edge>
+    <edge source="GNRH1" target="PROK2">
+      <data key="d0">0.897</data>
+    </edge>
+    <edge source="CRH" target="ADCYAP1">
+      <data key="d0">0.794</data>
+    </edge>
+    <edge source="ADCYAP1" target="TSHR">
+      <data key="d0">0.914</data>
+    </edge>
+    <edge source="ADCYAP1" target="ADORA2A">
+      <data key="d0">0.912</data>
+    </edge>
+    <edge source="KCNE2" target="KCNE5">
+      <data key="d0">0.791</data>
+    </edge>
+    <edge source="CXCR1" target="CXCR2">
+      <data key="d0">0.999</data>
+    </edge>
+    <edge source="RRM2" target="UHRF1">
+      <data key="d0">0.85</data>
+    </edge>
+    <edge source="ALOX15B" target="ALOX12B">
+      <data key="d0">0.909</data>
+    </edge>
+    <edge source="CLDN9" target="TJP3">
+      <data key="d0">0.823</data>
+    </edge>
+  </graph>
+</graphml>

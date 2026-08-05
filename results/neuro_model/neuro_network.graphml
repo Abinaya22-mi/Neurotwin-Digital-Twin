@@ -1,0 +1,738 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d0" for="edge" attr.name="relation" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="Amyloid_beta" />
+    <node id="Microglia" />
+    <node id="NLRP3" />
+    <node id="IL1B" />
+    <node id="TNF" />
+    <node id="IL6" />
+    <node id="NFKB1" />
+    <node id="STAT3" />
+    <node id="Neuroinflammation" />
+    <node id="Neuron" />
+    <node id="Synapse" />
+    <node id="Astrocyte" />
+    <node id="Complement_C3" />
+    <node id="Glymphatic_Clearance" />
+    <node id="BBB" />
+    <node id="Oxidative_Stress" />
+    <node id="Mitochondria" />
+    <node id="ABCB1" />
+    <node id="ACE" />
+    <node id="ACHE" />
+    <node id="ADORA2A" />
+    <node id="AKR1B1" />
+    <node id="AKR1C2" />
+    <node id="ALOX15B" />
+    <node id="ALOX5" />
+    <node id="AR" />
+    <node id="ATF3" />
+    <node id="ATF5" />
+    <node id="BCAR1" />
+    <node id="BRCA1" />
+    <node id="CACNA1H" />
+    <node id="CCNA2" />
+    <node id="CCND1" />
+    <node id="CCND2" />
+    <node id="CD28" />
+    <node id="CD38" />
+    <node id="CDK5R1" />
+    <node id="CDKN1A" />
+    <node id="CEBPA" />
+    <node id="CHGA" />
+    <node id="CREM" />
+    <node id="CRH" />
+    <node id="CXCL8" />
+    <node id="CXCR1" />
+    <node id="CXCR2" />
+    <node id="CYP2B6" />
+    <node id="DMRT1" />
+    <node id="E2F1" />
+    <node id="E2F3" />
+    <node id="E2F4" />
+    <node id="E4F1" />
+    <node id="EAPP" />
+    <node id="EGFR" />
+    <node id="EGR1" />
+    <node id="ELANE" />
+    <node id="EP300" />
+    <node id="ESR1" />
+    <node id="ESR2" />
+    <node id="ETS1" />
+    <node id="ETS2" />
+    <node id="F3" />
+    <node id="FAP" />
+    <node id="FAS" />
+    <node id="FASLG" />
+    <node id="FCER2" />
+    <node id="FGF2" />
+    <node id="FLT1" />
+    <node id="FN1" />
+    <node id="FOXA1" />
+    <node id="FOXO1" />
+    <node id="GDF15" />
+    <node id="GDNF" />
+    <node id="GFI1" />
+    <node id="GGPS1" />
+    <node id="GNRH1" />
+    <node id="HDAC1" />
+    <node id="HIF1A" />
+    <node id="HOXA9" />
+    <node id="HPSE" />
+    <node id="HSD11B2" />
+    <node id="HSF1" />
+    <node id="HSPA1A" />
+    <node id="HYAL1" />
+    <node id="IFNG" />
+    <node id="IGF2" />
+    <node id="IL2" />
+    <node id="IL2RB" />
+    <node id="IL3" />
+    <node id="IMPDH2" />
+    <node id="JUN" />
+    <node id="JUND" />
+    <node id="KLK3" />
+    <node id="LDLR" />
+    <node id="LEF1" />
+    <node id="LHB" />
+    <node id="LMTK2" />
+    <node id="LTB" />
+    <node id="MAML1" />
+    <node id="MMP14" />
+    <node id="MPO" />
+    <node id="MYB" />
+    <node id="MYC" />
+    <node id="NAB2" />
+    <node id="NF1" />
+    <node id="NKX2-3" />
+    <node id="NPAS3" />
+    <node id="NR4A1" />
+    <node id="NR4A2" />
+    <node id="PAX8" />
+    <node id="PCSK2" />
+    <node id="PDGFB" />
+    <node id="PDGFC" />
+    <node id="PITX1" />
+    <node id="PITX2" />
+    <node id="PLAU" />
+    <node id="PLAUR" />
+    <node id="PLK4" />
+    <node id="POR" />
+    <node id="POU2F1" />
+    <node id="POU3F1" />
+    <node id="POU3F2" />
+    <node id="PPARG" />
+    <node id="PRTN3" />
+    <node id="PSEN2" />
+    <node id="PTEN" />
+    <node id="PTGES" />
+    <node id="PTGS2" />
+    <node id="PTP4A1" />
+    <node id="RARA" />
+    <node id="RB1" />
+    <node id="RBL1" />
+    <node id="RBL2" />
+    <node id="RBMX" />
+    <node id="REL" />
+    <node id="RELA" />
+    <node id="REST" />
+    <node id="RRM2" />
+    <node id="RUNX1" />
+    <node id="RUNX2" />
+    <node id="SELE" />
+    <node id="SIRT1" />
+    <node id="SLC4A2" />
+    <node id="SLC9A3" />
+    <node id="SOD1" />
+    <node id="SOX18" />
+    <node id="SOX6" />
+    <node id="SP1" />
+    <node id="SPI1" />
+    <node id="SPRY1" />
+    <node id="STAT6" />
+    <node id="STIM1" />
+    <node id="STMN1" />
+    <node id="SYN1" />
+    <node id="SYN2" />
+    <node id="TAC1" />
+    <node id="TBXA2R" />
+    <node id="TCF4" />
+    <node id="TFPI2" />
+    <node id="TGFBR2" />
+    <node id="TH" />
+    <node id="TMPO" />
+    <node id="TNFSF10" />
+    <node id="TOE1" />
+    <node id="TOP2A" />
+    <node id="TP53" />
+    <node id="TP73" />
+    <node id="TSHR" />
+    <node id="TWIST1" />
+    <node id="TWIST2" />
+    <node id="UBE2S" />
+    <node id="UHRF1" />
+    <node id="USF2" />
+    <node id="VEGFA" />
+    <node id="VGF" />
+    <node id="WNT4" />
+    <node id="XBP1" />
+    <node id="YY1" />
+    <node id="ZBTB16" />
+    <node id="ZHX2" />
+    <node id="ZNF148" />
+    <edge source="Amyloid_beta" target="Microglia">
+      <data key="d0">activates</data>
+    </edge>
+    <edge source="Amyloid_beta" target="NLRP3">
+      <data key="d0">activates</data>
+    </edge>
+    <edge source="Microglia" target="IL1B">
+      <data key="d0">produces</data>
+    </edge>
+    <edge source="Microglia" target="TNF">
+      <data key="d0">produces</data>
+    </edge>
+    <edge source="Microglia" target="IL6">
+      <data key="d0">produces</data>
+    </edge>
+    <edge source="NLRP3" target="IL1B">
+      <data key="d0">activates</data>
+    </edge>
+    <edge source="IL1B" target="NFKB1">
+      <data key="d0">activates</data>
+    </edge>
+    <edge source="TNF" target="NFKB1">
+      <data key="d0">activates</data>
+    </edge>
+    <edge source="TNF" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="IL6" target="STAT3">
+      <data key="d0">activates</data>
+    </edge>
+    <edge source="IL6" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="NFKB1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="STAT3" target="Neuroinflammation">
+      <data key="d0">induces</data>
+    </edge>
+    <edge source="Neuroinflammation" target="Neuron">
+      <data key="d0">damages</data>
+    </edge>
+    <edge source="Neuron" target="Synapse">
+      <data key="d0">loses</data>
+    </edge>
+    <edge source="Astrocyte" target="Complement_C3">
+      <data key="d0">produces</data>
+    </edge>
+    <edge source="Complement_C3" target="Neuron">
+      <data key="d0">damages</data>
+    </edge>
+    <edge source="Glymphatic_Clearance" target="Amyloid_beta">
+      <data key="d0">removes</data>
+    </edge>
+    <edge source="BBB" target="Microglia">
+      <data key="d0">recruits</data>
+    </edge>
+    <edge source="Oxidative_Stress" target="Neuron">
+      <data key="d0">damages</data>
+    </edge>
+    <edge source="Mitochondria" target="Oxidative_Stress">
+      <data key="d0">increases</data>
+    </edge>
+    <edge source="ABCB1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="ACE" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="ACHE" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="ADORA2A" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="AKR1B1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="AKR1C2" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="ALOX15B" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="ALOX5" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="AR" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="ATF3" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="ATF5" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="BCAR1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="BRCA1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="CACNA1H" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="CCNA2" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="CCND1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="CCND2" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="CD28" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="CD38" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="CDK5R1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="CDKN1A" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="CEBPA" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="CHGA" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="CREM" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="CRH" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="CXCL8" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="CXCR1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="CXCR2" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="CYP2B6" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="DMRT1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="E2F1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="E2F3" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="E2F4" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="E4F1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="EAPP" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="EGFR" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="EGR1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="ELANE" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="EP300" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="ESR1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="ESR2" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="ETS1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="ETS2" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="F3" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="FAP" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="FAS" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="FASLG" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="FCER2" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="FGF2" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="FLT1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="FN1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="FOXA1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="FOXO1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="GDF15" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="GDNF" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="GFI1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="GGPS1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="GNRH1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="HDAC1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="HIF1A" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="HOXA9" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="HPSE" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="HSD11B2" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="HSF1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="HSPA1A" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="HYAL1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="IFNG" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="IGF2" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="IL2" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="IL2RB" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="IL3" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="IMPDH2" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="JUN" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="JUND" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="KLK3" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="LDLR" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="LEF1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="LHB" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="LMTK2" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="LTB" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="MAML1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="MMP14" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="MPO" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="MYB" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="MYC" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="NAB2" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="NF1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="NKX2-3" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="NPAS3" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="NR4A1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="NR4A2" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="PAX8" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="PCSK2" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="PDGFB" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="PDGFC" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="PITX1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="PITX2" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="PLAU" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="PLAUR" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="PLK4" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="POR" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="POU2F1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="POU3F1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="POU3F2" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="PPARG" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="PRTN3" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="PSEN2" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="PTEN" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="PTGES" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="PTGS2" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="PTP4A1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="RARA" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="RB1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="RBL1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="RBL2" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="RBMX" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="REL" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="RELA" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="REST" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="RRM2" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="RUNX1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="RUNX2" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="SELE" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="SIRT1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="SLC4A2" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="SLC9A3" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="SOD1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="SOX18" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="SOX6" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="SP1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="SPI1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="SPRY1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="STAT6" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="STIM1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="STMN1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="SYN1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="SYN2" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="TAC1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="TBXA2R" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="TCF4" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="TFPI2" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="TGFBR2" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="TH" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="TMPO" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="TNFSF10" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="TOE1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="TOP2A" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="TP53" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="TP73" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="TSHR" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="TWIST1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="TWIST2" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="UBE2S" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="UHRF1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="USF2" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="VEGFA" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="VGF" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="WNT4" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="XBP1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="YY1" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="ZBTB16" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="ZHX2" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+    <edge source="ZNF148" target="Neuroinflammation">
+      <data key="d0">regulates</data>
+    </edge>
+  </graph>
+</graphml>

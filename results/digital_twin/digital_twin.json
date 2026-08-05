@@ -1,0 +1,26 @@
+{
+    "Disease": "Alzheimer's Disease",
+    "Simulation_Time": 31,
+    "Baseline_Neuron": -299.0057,
+    "Drug_Neuron": -41.4565,
+    "Improvement": 257.5492,
+    "Top_Master_Regulators": [
+        "EGR1",
+        "CCNA2",
+        "ELANE",
+        "UHRF1",
+        "SELE",
+        "F3",
+        "NFKB1",
+        "RELA",
+        "GNRH1",
+        "SP1"
+    ],
+    "Top_Features": [
+        "Glymphatic",
+        "IL6",
+        "Amyloid",
+        "NFKB",
+        "Microglia"
+    ]
+}

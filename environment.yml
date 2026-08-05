@@ -1,0 +1,17 @@
+name: neurotwin
+
+channels:
+  - conda-forge
+  - bioconda
+
+dependencies:
+  - python=3.11
+  - r-base
+  - r-deseq2
+  - pandas
+  - numpy
+  - scipy
+  - scikit-learn
+  - matplotlib
+  - networkx
+  - gseapy

@@ -1,0 +1,350 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="directed">
+    <node id="AR" />
+    <node id="CRH" />
+    <node id="ATF3" />
+    <node id="SELE" />
+    <node id="ATF5" />
+    <node id="EGR1" />
+    <node id="BRCA1" />
+    <node id="CEBPA" />
+    <node id="CXCR2" />
+    <node id="ELANE" />
+    <node id="CREM" />
+    <node id="CCNA2" />
+    <node id="E2F1" />
+    <node id="RRM2" />
+    <node id="UHRF1" />
+    <node id="E2F3" />
+    <node id="E2F4" />
+    <node id="PLK4" />
+    <node id="E4F1" />
+    <node id="ABCB1" />
+    <node id="ACE" />
+    <node id="ACHE" />
+    <node id="AKR1B1" />
+    <node id="ALOX5" />
+    <node id="BCAR1" />
+    <node id="CACNA1H" />
+    <node id="CCND1" />
+    <node id="CCND2" />
+    <node id="CD28" />
+    <node id="CDK5R1" />
+    <node id="CDKN1A" />
+    <node id="CHGA" />
+    <node id="CXCL8" />
+    <node id="CYP2B6" />
+    <node id="DMRT1" />
+    <node id="EAPP" />
+    <node id="EGFR" />
+    <node id="EP300" />
+    <node id="F3" />
+    <node id="FAP" />
+    <node id="FAS" />
+    <node id="FASLG" />
+    <node id="FCER2" />
+    <node id="FGF2" />
+    <node id="FLT1" />
+    <node id="FN1" />
+    <node id="GDF15" />
+    <node id="GDNF" />
+    <node id="GGPS1" />
+    <node id="HIF1A" />
+    <node id="HPSE" />
+    <node id="HSD11B2" />
+    <node id="HYAL1" />
+    <node id="IFNG" />
+    <node id="IGF2" />
+    <node id="IL2" />
+    <node id="IL2RB" />
+    <node id="IL3" />
+    <node id="IL6" />
+    <node id="IMPDH2" />
+    <node id="KLK3" />
+    <node id="LDLR" />
+    <node id="LHB" />
+    <node id="LMTK2" />
+    <node id="LTB" />
+    <node id="MMP14" />
+    <node id="MYB" />
+    <node id="NAB2" />
+    <node id="NFKB1" />
+    <node id="PCSK2" />
+    <node id="PDGFB" />
+    <node id="PDGFC" />
+    <node id="PLAU" />
+    <node id="PLAUR" />
+    <node id="POR" />
+    <node id="PPARG" />
+    <node id="PSEN2" />
+    <node id="PTEN" />
+    <node id="PTGES" />
+    <node id="PTGS2" />
+    <node id="PTP4A1" />
+    <node id="RBL2" />
+    <node id="SLC4A2" />
+    <node id="SLC9A3" />
+    <node id="SOD1" />
+    <node id="SOX18" />
+    <node id="SPRY1" />
+    <node id="STIM1" />
+    <node id="STMN1" />
+    <node id="SYN1" />
+    <node id="SYN2" />
+    <node id="TBXA2R" />
+    <node id="TCF4" />
+    <node id="TFPI2" />
+    <node id="TGFBR2" />
+    <node id="TH" />
+    <node id="TMPO" />
+    <node id="TNF" />
+    <node id="TNFSF10" />
+    <node id="TOE1" />
+    <node id="TP53" />
+    <node id="TP73" />
+    <node id="UBE2S" />
+    <node id="VEGFA" />
+    <node id="WNT4" />
+    <node id="ESR1" />
+    <node id="ESR2" />
+    <node id="ETS1" />
+    <node id="ETS2" />
+    <node id="FOXA1" />
+    <node id="HSPA1A" />
+    <node id="FOXO1" />
+    <node id="GFI1" />
+    <node id="HDAC1" />
+    <node id="HOXA9" />
+    <node id="HSF1" />
+    <node id="JUN" />
+    <node id="JUND" />
+    <node id="LEF1" />
+    <node id="MAML1" />
+    <node id="MYC" />
+    <node id="CD38" />
+    <node id="NF1" />
+    <node id="GNRH1" />
+    <node id="ADORA2A" />
+    <node id="NKX2-3" />
+    <node id="NPAS3" />
+    <node id="VGF" />
+    <node id="NR4A1" />
+    <node id="NR4A2" />
+    <node id="PAX8" />
+    <node id="TSHR" />
+    <node id="PITX1" />
+    <node id="PITX2" />
+    <node id="POU2F1" />
+    <node id="POU3F1" />
+    <node id="POU3F2" />
+    <node id="RARA" />
+    <node id="RBL1" />
+    <node id="RBMX" />
+    <node id="REL" />
+    <node id="RELA" />
+    <node id="REST" />
+    <node id="TAC1" />
+    <node id="RUNX1" />
+    <node id="MPO" />
+    <node id="RUNX2" />
+    <node id="SIRT1" />
+    <node id="SOX6" />
+    <node id="SP1" />
+    <node id="ALOX15B" />
+    <node id="SPI1" />
+    <node id="CXCR1" />
+    <node id="PRTN3" />
+    <node id="STAT6" />
+    <node id="TWIST1" />
+    <node id="AKR1C2" />
+    <node id="TWIST2" />
+    <node id="RB1" />
+    <node id="TOP2A" />
+    <node id="USF2" />
+    <node id="XBP1" />
+    <node id="YY1" />
+    <node id="ZBTB16" />
+    <node id="ZHX2" />
+    <node id="ZNF148" />
+    <edge source="AR" target="CRH" />
+    <edge source="ATF3" target="SELE" />
+    <edge source="ATF5" target="EGR1" />
+    <edge source="EGR1" target="ABCB1" />
+    <edge source="EGR1" target="ACE" />
+    <edge source="EGR1" target="ACHE" />
+    <edge source="EGR1" target="AKR1B1" />
+    <edge source="EGR1" target="ALOX5" />
+    <edge source="EGR1" target="AR" />
+    <edge source="EGR1" target="ATF3" />
+    <edge source="EGR1" target="BCAR1" />
+    <edge source="EGR1" target="CACNA1H" />
+    <edge source="EGR1" target="CCND1" />
+    <edge source="EGR1" target="CCND2" />
+    <edge source="EGR1" target="CD28" />
+    <edge source="EGR1" target="CDK5R1" />
+    <edge source="EGR1" target="CDKN1A" />
+    <edge source="EGR1" target="CHGA" />
+    <edge source="EGR1" target="CXCL8" />
+    <edge source="EGR1" target="CYP2B6" />
+    <edge source="EGR1" target="DMRT1" />
+    <edge source="EGR1" target="EAPP" />
+    <edge source="EGR1" target="EGFR" />
+    <edge source="EGR1" target="EP300" />
+    <edge source="EGR1" target="F3" />
+    <edge source="EGR1" target="FAP" />
+    <edge source="EGR1" target="FAS" />
+    <edge source="EGR1" target="FASLG" />
+    <edge source="EGR1" target="FCER2" />
+    <edge source="EGR1" target="FGF2" />
+    <edge source="EGR1" target="FLT1" />
+    <edge source="EGR1" target="FN1" />
+    <edge source="EGR1" target="GDF15" />
+    <edge source="EGR1" target="GDNF" />
+    <edge source="EGR1" target="GGPS1" />
+    <edge source="EGR1" target="HIF1A" />
+    <edge source="EGR1" target="HPSE" />
+    <edge source="EGR1" target="HSD11B2" />
+    <edge source="EGR1" target="HYAL1" />
+    <edge source="EGR1" target="IFNG" />
+    <edge source="EGR1" target="IGF2" />
+    <edge source="EGR1" target="IL2" />
+    <edge source="EGR1" target="IL2RB" />
+    <edge source="EGR1" target="IL3" />
+    <edge source="EGR1" target="IL6" />
+    <edge source="EGR1" target="IMPDH2" />
+    <edge source="EGR1" target="KLK3" />
+    <edge source="EGR1" target="LDLR" />
+    <edge source="EGR1" target="LHB" />
+    <edge source="EGR1" target="LMTK2" />
+    <edge source="EGR1" target="LTB" />
+    <edge source="EGR1" target="MMP14" />
+    <edge source="EGR1" target="MYB" />
+    <edge source="EGR1" target="NAB2" />
+    <edge source="EGR1" target="NFKB1" />
+    <edge source="EGR1" target="PCSK2" />
+    <edge source="EGR1" target="PDGFB" />
+    <edge source="EGR1" target="PDGFC" />
+    <edge source="EGR1" target="PLAU" />
+    <edge source="EGR1" target="PLAUR" />
+    <edge source="EGR1" target="POR" />
+    <edge source="EGR1" target="PPARG" />
+    <edge source="EGR1" target="PSEN2" />
+    <edge source="EGR1" target="PTEN" />
+    <edge source="EGR1" target="PTGES" />
+    <edge source="EGR1" target="PTGS2" />
+    <edge source="EGR1" target="PTP4A1" />
+    <edge source="EGR1" target="RBL2" />
+    <edge source="EGR1" target="SLC4A2" />
+    <edge source="EGR1" target="SLC9A3" />
+    <edge source="EGR1" target="SOD1" />
+    <edge source="EGR1" target="SOX18" />
+    <edge source="EGR1" target="SPRY1" />
+    <edge source="EGR1" target="STIM1" />
+    <edge source="EGR1" target="STMN1" />
+    <edge source="EGR1" target="SYN1" />
+    <edge source="EGR1" target="SYN2" />
+    <edge source="EGR1" target="TBXA2R" />
+    <edge source="EGR1" target="TCF4" />
+    <edge source="EGR1" target="TFPI2" />
+    <edge source="EGR1" target="TGFBR2" />
+    <edge source="EGR1" target="TH" />
+    <edge source="EGR1" target="TMPO" />
+    <edge source="EGR1" target="TNF" />
+    <edge source="EGR1" target="TNFSF10" />
+    <edge source="EGR1" target="TOE1" />
+    <edge source="EGR1" target="TP53" />
+    <edge source="EGR1" target="TP73" />
+    <edge source="EGR1" target="UBE2S" />
+    <edge source="EGR1" target="VEGFA" />
+    <edge source="EGR1" target="WNT4" />
+    <edge source="BRCA1" target="EGR1" />
+    <edge source="CEBPA" target="CXCR2" />
+    <edge source="CEBPA" target="ELANE" />
+    <edge source="CREM" target="CCNA2" />
+    <edge source="E2F1" target="RRM2" />
+    <edge source="E2F1" target="UHRF1" />
+    <edge source="UHRF1" target="ABCB1" />
+    <edge source="UHRF1" target="PPARG" />
+    <edge source="UHRF1" target="RB1" />
+    <edge source="UHRF1" target="TOP2A" />
+    <edge source="UHRF1" target="VEGFA" />
+    <edge source="E2F3" target="CCNA2" />
+    <edge source="E2F4" target="PLK4" />
+    <edge source="E4F1" target="CCNA2" />
+    <edge source="MYB" target="ELANE" />
+    <edge source="NFKB1" target="ADORA2A" />
+    <edge source="NFKB1" target="CD38" />
+    <edge source="NFKB1" target="CXCR2" />
+    <edge source="NFKB1" target="EGR1" />
+    <edge source="NFKB1" target="F3" />
+    <edge source="NFKB1" target="SELE" />
+    <edge source="PPARG" target="TSHR" />
+    <edge source="TP53" target="CCNA2" />
+    <edge source="TP53" target="EGR1" />
+    <edge source="TP53" target="UHRF1" />
+    <edge source="ESR1" target="CCNA2" />
+    <edge source="ESR1" target="CRH" />
+    <edge source="ESR2" target="CRH" />
+    <edge source="ETS1" target="EGR1" />
+    <edge source="ETS2" target="EGR1" />
+    <edge source="FOXA1" target="HSPA1A" />
+    <edge source="FOXO1" target="EGR1" />
+    <edge source="GFI1" target="ELANE" />
+    <edge source="HDAC1" target="EGR1" />
+    <edge source="HOXA9" target="SELE" />
+    <edge source="HSF1" target="HSPA1A" />
+    <edge source="JUN" target="F3" />
+    <edge source="JUND" target="F3" />
+    <edge source="LEF1" target="ELANE" />
+    <edge source="MAML1" target="EGR1" />
+    <edge source="MYC" target="CCNA2" />
+    <edge source="MYC" target="CD38" />
+    <edge source="NF1" target="GNRH1" />
+    <edge source="NKX2-3" target="EGR1" />
+    <edge source="NPAS3" target="VGF" />
+    <edge source="NR4A1" target="CCNA2" />
+    <edge source="NR4A2" target="CRH" />
+    <edge source="PAX8" target="TSHR" />
+    <edge source="PITX1" target="GNRH1" />
+    <edge source="PITX2" target="GNRH1" />
+    <edge source="POU2F1" target="GNRH1" />
+    <edge source="POU3F1" target="GNRH1" />
+    <edge source="POU3F2" target="GNRH1" />
+    <edge source="RARA" target="CRH" />
+    <edge source="RBL1" target="CCNA2" />
+    <edge source="RBMX" target="EGR1" />
+    <edge source="REL" target="F3" />
+    <edge source="REL" target="SELE" />
+    <edge source="RELA" target="ADORA2A" />
+    <edge source="RELA" target="CD38" />
+    <edge source="RELA" target="CXCR2" />
+    <edge source="RELA" target="EGR1" />
+    <edge source="RELA" target="F3" />
+    <edge source="RELA" target="SELE" />
+    <edge source="REST" target="TAC1" />
+    <edge source="REST" target="VGF" />
+    <edge source="RUNX1" target="ELANE" />
+    <edge source="RUNX1" target="MPO" />
+    <edge source="RUNX2" target="ELANE" />
+    <edge source="SIRT1" target="SELE" />
+    <edge source="SOX6" target="CCNA2" />
+    <edge source="SP1" target="ALOX15B" />
+    <edge source="SP1" target="CCNA2" />
+    <edge source="SP1" target="EGR1" />
+    <edge source="SP1" target="F3" />
+    <edge source="SP1" target="MPO" />
+    <edge source="SPI1" target="CXCR1" />
+    <edge source="SPI1" target="ELANE" />
+    <edge source="SPI1" target="PRTN3" />
+    <edge source="STAT6" target="SELE" />
+    <edge source="TWIST1" target="AKR1C2" />
+    <edge source="TWIST2" target="AKR1C2" />
+    <edge source="USF2" target="CXCR2" />
+    <edge source="XBP1" target="HSPA1A" />
+    <edge source="YY1" target="ADORA2A" />
+    <edge source="ZBTB16" target="CCNA2" />
+    <edge source="ZHX2" target="CCNA2" />
+    <edge source="ZNF148" target="ADORA2A" />
+  </graph>
+</graphml>

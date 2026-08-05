@@ -1,0 +1,2 @@
+Disease,Simulation_Time,Baseline_Neuron,Drug_Neuron,Improvement,Top_Master_Regulators,Top_Features
+Alzheimer's Disease,31,-299.0057,-41.4565,257.5492,"['EGR1', 'CCNA2', 'ELANE', 'UHRF1', 'SELE', 'F3', 'NFKB1', 'RELA', 'GNRH1', 'SP1']","['Glymphatic', 'IL6', 'Amyloid', 'NFKB', 'Microglia']"
