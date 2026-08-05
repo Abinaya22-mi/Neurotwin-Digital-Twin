@@ -1,4 +1,4 @@
-# NeuroTwin: An AI-Driven Digital Twin Framework for Alzheimer's Disease
+# NeuroTwin: An AI-Driven Digital Twin Framework for Alzheimer's Disease Using Transcriptomics, Network Biology, and Machine Learning
 
 ## Overview
 
