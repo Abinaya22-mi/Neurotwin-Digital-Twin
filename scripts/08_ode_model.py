@@ -1,137 +1,217 @@
-"""
-=====================================================
-NeuroTwin
-Module 08 : Dynamic ODE Simulation
-=====================================================
-"""
-
 from pathlib import Path
+
 import numpy as np
 import pandas as pd
 from scipy.integrate import solve_ivp
 
-# --------------------------------------------
-# Paths
-# --------------------------------------------
+
+# ============================================================
+# NeuroTwin - Disease-State ODE Model
+# ============================================================
 
 PROJECT = Path.cwd()
 
 OUT = PROJECT / "results" / "simulation"
 
-OUT.mkdir(parents=True, exist_ok=True)
+OUT.mkdir(
+    parents=True,
+    exist_ok=True,
+)
 
-# --------------------------------------------
+
+# ============================================================
 # ODE system
-# --------------------------------------------
+# ============================================================
 
 def model(t, y):
 
-    A, M, I, N, G, S = y
+    Amyloid, Microglia, IL6, NFKB, Glymphatic, Neuron = y
 
-    dA = 0.50 - 0.10*A*G
+    # --------------------------------------------------------
+    # Amyloid accumulation
+    # --------------------------------------------------------
 
-    dM = 0.40*A - 0.20*M
+    dAmyloid = (
+        0.08 * (1.0 - Amyloid)
+        - 0.025 * Amyloid * Glymphatic
+    )
 
-    dI = 0.50*M - 0.20*I
+    # --------------------------------------------------------
+    # Microglial activation
+    # --------------------------------------------------------
 
-    dN = 0.40*I - 0.20*N
+    dMicroglia = (
+        0.10 * Amyloid * (1.0 - Microglia)
+        - 0.06 * Microglia
+    )
 
-    dG = -0.02*A
+    # --------------------------------------------------------
+    # IL-6 inflammatory signalling
+    # --------------------------------------------------------
 
-    dS = -0.30*N
+    dIL6 = (
+        0.10 * Microglia * (1.0 - IL6)
+        - 0.08 * IL6
+    )
+
+    # --------------------------------------------------------
+    # NF-kB activation
+    # --------------------------------------------------------
+
+    dNFKB = (
+        0.10 * IL6 * (1.0 - NFKB)
+        - 0.08 * NFKB
+    )
+
+    # --------------------------------------------------------
+    # Glymphatic clearance
+    # --------------------------------------------------------
+
+    dGlymphatic = (
+        -0.03 * Amyloid * Glymphatic
+        + 0.015 * (1.0 - Glymphatic)
+    )
+
+    # --------------------------------------------------------
+    # Neuronal state
+    # --------------------------------------------------------
+
+    inflammatory_burden = (
+        0.45 * Amyloid
+        + 0.30 * Microglia
+        + 0.25 * NFKB
+    )
+
+    dNeuron = (
+        0.015 * (1.0 - Neuron)
+        - 0.06 * inflammatory_burden * Neuron
+    )
 
     return [
-
-        dA,
-
-        dM,
-
-        dI,
-
-        dN,
-
-        dG,
-
-        dS
-
+        dAmyloid,
+        dMicroglia,
+        dIL6,
+        dNFKB,
+        dGlymphatic,
+        dNeuron,
     ]
 
-# --------------------------------------------
+
+# ============================================================
 # Initial state
-# --------------------------------------------
+# ============================================================
 
 y0 = [
-
-    1.0,
-
-    0.5,
-
-    0.2,
-
-    0.2,
-
-    1.0,
-
-    1.0
-
+    0.20,  # Amyloid
+    0.20,  # Microglia
+    0.10,  # IL6
+    0.10,  # NFKB
+    0.90,  # Glymphatic
+    1.00,  # Neuron
 ]
 
-# --------------------------------------------
-# Simulate
-# --------------------------------------------
+
+# ============================================================
+# Simulation
+# ============================================================
 
 time = np.linspace(
-
     0,
-
     100,
-
-    300
-
+    300,
 )
 
 sol = solve_ivp(
-
     model,
-
-    (0,100),
-
+    (0, 100),
     y0,
-
-    t_eval=time
-
+    t_eval=time,
+    method="RK45",
+    rtol=1e-7,
+    atol=1e-9,
 )
 
-# --------------------------------------------
-# Save
-# --------------------------------------------
 
-results = pd.DataFrame({
+if not sol.success:
 
-    "Time":sol.t,
+    raise RuntimeError(
+        f"ODE integration failed: {sol.message}"
+    )
 
-    "Amyloid":sol.y[0],
 
-    "Microglia":sol.y[1],
+# ============================================================
+# Save results
+# ============================================================
 
-    "IL6":sol.y[2],
+results = pd.DataFrame(
+    {
+        "Time": sol.t,
+        "Amyloid": sol.y[0],
+        "Microglia": sol.y[1],
+        "IL6": sol.y[2],
+        "NFKB": sol.y[3],
+        "Glymphatic": sol.y[4],
+        "Neuron": sol.y[5],
+    }
+)
 
-    "NFKB":sol.y[3],
-
-    "Glymphatic":sol.y[4],
-
-    "Neuron":sol.y[5]
-
-})
 
 results.to_csv(
-
-    OUT/"ode_simulation.csv",
-
-    index=False
-
+    OUT / "ode_simulation.csv",
+    index=False,
 )
 
-print("\nSimulation Complete")
 
-print(results.head())
+# ============================================================
+# Quality checks
+# ============================================================
+
+state_columns = [
+    "Amyloid",
+    "Microglia",
+    "IL6",
+    "NFKB",
+    "Glymphatic",
+    "Neuron",
+]
+
+print("\n==============================================")
+print(" NeuroTwin ODE Simulation")
+print("==============================================")
+
+print(
+    f"Time points: {len(results)}"
+)
+
+print(
+    f"Simulation time: "
+    f"{results['Time'].min():.2f} - "
+    f"{results['Time'].max():.2f}"
+)
+
+print("\nFinal state:")
+
+print(
+    results[state_columns]
+    .iloc[-1]
+    .round(4)
+)
+
+print("\nState ranges:")
+
+for column in state_columns:
+
+    print(
+        f"{column:12s}: "
+        f"{results[column].min():.4f} "
+        f"to "
+        f"{results[column].max():.4f}"
+    )
+
+print(
+    "\nSimulation Complete."
+)
+
+print(
+    f"Saved: {OUT / 'ode_simulation.csv'}"
+)

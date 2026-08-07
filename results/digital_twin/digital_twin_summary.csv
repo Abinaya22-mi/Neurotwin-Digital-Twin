@@ -1,2 +1,2 @@
 Project,Disease,Simulation_Time,Baseline_Neuron,Perturbed_Neuron,Simulated_Neuron_Change,Top_Master_Regulators,Top_ML_Features,Test_R2,Test_MAE,Test_RMSE,CV_R2_Mean,CV_R2_SD,CV_MAE_Mean,CV_MAE_SD
-NeuroTwin,Alzheimer's Disease,31.77257525083612,-299.005657,-41.456474,257.549184,EGR1;CCNA2;ELANE;UHRF1;SELE;F3;NFKB1;RELA;GNRH1;SP1,Glymphatic;NFKB;Amyloid;Microglia;IL6,0.995585,2.250527,5.172987,0.992703,0.006109,2.93614,0.933713
+NeuroTwin,Alzheimer's Disease,100.0,0.280522,0.311669,0.031147,EGR1;CCNA2;ELANE;UHRF1;SELE;F3;NFKB1;RELA;GNRH1;SP1,Glymphatic;Amyloid;Microglia;IL6;NFKB,0.999896,0.001348,0.002171,0.999867,4.8e-05,0.00146,0.00023

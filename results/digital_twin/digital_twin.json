@@ -1,10 +1,10 @@
 {
     "Project": "NeuroTwin",
     "Disease": "Alzheimer's Disease",
-    "Simulation_Time": 31.77257525083612,
-    "Baseline_Neuron": -299.005657,
-    "Perturbed_Neuron": -41.456474,
-    "Simulated_Neuron_Change": 257.549184,
+    "Simulation_Time": 100.0,
+    "Baseline_Neuron": 0.280522,
+    "Perturbed_Neuron": 0.311669,
+    "Simulated_Neuron_Change": 0.031147,
     "Top_Master_Regulators": [
         "EGR1",
         "CCNA2",
@@ -19,19 +19,19 @@
     ],
     "Top_ML_Features": [
         "Glymphatic",
-        "NFKB",
         "Amyloid",
         "Microglia",
-        "IL6"
+        "IL6",
+        "NFKB"
     ],
     "Machine_Learning_Metrics": {
-        "Test_R2": 0.995585,
-        "Test_MAE": 2.250527,
-        "Test_RMSE": 5.172987,
-        "CV_R2_Mean": 0.992703,
-        "CV_R2_SD": 0.006109,
-        "CV_MAE_Mean": 2.93614,
-        "CV_MAE_SD": 0.933713
+        "Test_R2": 0.999896,
+        "Test_MAE": 0.001348,
+        "Test_RMSE": 0.002171,
+        "CV_R2_Mean": 0.999867,
+        "CV_R2_SD": 4.8e-05,
+        "CV_MAE_Mean": 0.00146,
+        "CV_MAE_SD": 0.00023
     },
     "Interpretation": "Computational disease-state simulation and hypothetical perturbation analysis."
 }
