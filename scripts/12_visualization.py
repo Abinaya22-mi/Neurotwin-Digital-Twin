@@ -1,115 +1,198 @@
-"""
-=========================================================
-NeuroTwin
-Module 12 : Publication Figures
-=========================================================
-"""
-
 from pathlib import Path
-import pandas as pd
+
 import matplotlib.pyplot as plt
+import pandas as pd
+
+
+# ============================================================
+# NeuroTwin - Visualization
+# ============================================================
 
 PROJECT = Path.cwd()
 
 RESULTS = PROJECT / "results"
-
 FIG = RESULTS / "figures"
 
 FIG.mkdir(parents=True, exist_ok=True)
 
-# ---------------------------------------
-# ODE Simulation
-# ---------------------------------------
 
-ode = pd.read_csv(
-    RESULTS/"simulation"/"ode_simulation.csv"
-)
+# ============================================================
+# 1. ODE Simulation
+# ============================================================
 
-plt.figure(figsize=(8,5))
+ode_file = RESULTS / "simulation" / "ode_simulation.csv"
 
-for col in ode.columns[1:]:
+if ode_file.exists():
 
-    plt.plot(
-        ode["Time"],
-        ode[col],
-        label=col
+    ode = pd.read_csv(ode_file)
+
+    plt.figure(figsize=(8, 5))
+
+    for col in ode.columns:
+
+        if col != "Time":
+
+            plt.plot(
+                ode["Time"],
+                ode[col],
+                label=col,
+            )
+
+    plt.xlabel("Time")
+    plt.ylabel("State")
+    plt.title("NeuroTwin Disease-State Simulation")
+    plt.legend()
+    plt.tight_layout()
+
+    plt.savefig(
+        FIG / "Figure5_ODE.png",
+        dpi=300,
+        bbox_inches="tight",
     )
 
-plt.xlabel("Time")
+    plt.close()
 
-plt.ylabel("Activity")
+    print("Created Figure5_ODE.png")
 
-plt.title("NeuroTwin Disease Simulation")
 
-plt.legend()
+# ============================================================
+# 2. Perturbation Simulation
+# ============================================================
 
-plt.tight_layout()
+drug_file = RESULTS / "drug" / "drug_simulation.csv"
 
-plt.savefig(
-    FIG/"Figure5_ODE.png",
-    dpi=300
+if drug_file.exists():
+
+    perturbation = pd.read_csv(drug_file)
+
+    plt.figure(figsize=(8, 5))
+
+    if "Neuron" in perturbation.columns:
+
+        plt.plot(
+            perturbation["Time"],
+            perturbation["Neuron"],
+            linewidth=2,
+            label="Perturbed",
+        )
+
+    plt.xlabel("Time")
+    plt.ylabel("Neuron State")
+    plt.title("Hypothetical Disease-State Perturbation")
+    plt.legend()
+    plt.tight_layout()
+
+    plt.savefig(
+        FIG / "Figure6_DrugSimulation.png",
+        dpi=300,
+        bbox_inches="tight",
+    )
+
+    plt.close()
+
+    print("Created Figure6_DrugSimulation.png")
+
+
+# ============================================================
+# 3. Feature Importance
+# ============================================================
+
+importance_file = (
+    RESULTS
+    / "machine_learning"
+    / "feature_importance.csv"
 )
 
-plt.close()
+if importance_file.exists():
 
-# ---------------------------------------
-# Drug Simulation
-# ---------------------------------------
+    importance = pd.read_csv(importance_file)
 
-drug = pd.read_csv(
-    RESULTS/"drug"/"drug_simulation.csv"
+    plt.figure(figsize=(7, 5))
+
+    plt.barh(
+        importance["Feature"],
+        importance["Importance"],
+    )
+
+    plt.xlabel("Importance")
+    plt.ylabel("Feature")
+    plt.title("Random Forest Feature Importance")
+
+    plt.gca().invert_yaxis()
+
+    plt.tight_layout()
+
+    plt.savefig(
+        FIG / "Figure7_FeatureImportance.png",
+        dpi=300,
+        bbox_inches="tight",
+    )
+
+    plt.close()
+
+    print("Created Figure7_FeatureImportance.png")
+
+
+# ============================================================
+# 4. Actual vs Predicted
+# ============================================================
+
+prediction_file = (
+    RESULTS
+    / "machine_learning"
+    / "disease_prediction.csv"
 )
 
-plt.figure(figsize=(8,5))
+if prediction_file.exists():
 
-plt.plot(
-    drug["Time"],
-    drug["Neuron"],
-    linewidth=2,
-    label="Drug"
-)
+    prediction = pd.read_csv(prediction_file)
 
-plt.xlabel("Time")
+    if {
+        "Actual",
+        "Predicted",
+    }.issubset(prediction.columns):
 
-plt.ylabel("Neuron Survival")
+        plt.figure(figsize=(6, 6))
 
-plt.title("Drug Perturbation")
+        plt.scatter(
+            prediction["Actual"],
+            prediction["Predicted"],
+            alpha=0.8,
+        )
 
-plt.legend()
+        minimum = min(
+            prediction["Actual"].min(),
+            prediction["Predicted"].min(),
+        )
 
-plt.tight_layout()
+        maximum = max(
+            prediction["Actual"].max(),
+            prediction["Predicted"].max(),
+        )
 
-plt.savefig(
-    FIG/"Figure6_DrugSimulation.png",
-    dpi=300
-)
+        plt.plot(
+            [minimum, maximum],
+            [minimum, maximum],
+            linestyle="--",
+        )
 
-plt.close()
+        plt.xlabel("Actual Disease Severity")
+        plt.ylabel("Predicted Disease Severity")
+        plt.title("Random Forest: Actual vs Predicted")
 
-# ---------------------------------------
-# Feature Importance
-# ---------------------------------------
+        plt.tight_layout()
 
-importance = pd.read_csv(
-    RESULTS/"machine_learning"/"feature_importance.csv"
-)
+        plt.savefig(
+            FIG / "Figure13_Actual_vs_Predicted.png",
+            dpi=300,
+            bbox_inches="tight",
+        )
 
-plt.figure(figsize=(6,4))
+        plt.close()
 
-plt.bar(
-    importance["Feature"],
-    importance["Importance"]
-)
+        print(
+            "Created Figure13_Actual_vs_Predicted.png"
+        )
 
-plt.xticks(rotation=30)
 
-plt.tight_layout()
-
-plt.savefig(
-    FIG/"Figure7_FeatureImportance.png",
-    dpi=300
-)
-
-plt.close()
-
-print("\nPublication figures generated.")
+print("\nVisualization complete.")
