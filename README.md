@@ -1,660 +1,461 @@
-# NeuroTwin: Transcriptomics-Driven Disease-State Modelling
+k# NeuroTwin — Computational Digital Twin for Alzheimer's Disease
 
-An integrated computational framework combining transcriptomics, network biology, machine learning, and ODE-based dynamic modelling to investigate molecular alterations associated with Alzheimer's disease and simulate hypothetical disease-state perturbations.
+**An integrated computational framework combining transcriptomics, network biology, dynamical systems modeling, machine learning, and perturbation simulation to investigate Alzheimer's disease-associated molecular states.**
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python)
 ![R](https://img.shields.io/badge/R-4.x-276DC3?logo=r)
-![DESeq2](https://img.shields.io/badge/DESeq2-RNA--seq-276DC3)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-F7931E?logo=scikitlearn)
-![SciPy](https://img.shields.io/badge/SciPy-Scientific%20Computing-8CAAE6?logo=scipy)
-![License](https://img.shields.io/badge/License-MIT-green)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Random%20Forest-orange)
+![Systems Biology](https://img.shields.io/badge/Systems-Biology-green)
+![RNA-seq](https://img.shields.io/badge/RNA--seq-Transcriptomics-purple)
+![ODE Modeling](https://img.shields.io/badge/Modeling-ODEs-red)
+![Network Biology](https://img.shields.io/badge/Network-Biology-teal)
+![License](https://img.shields.io/badge/License-MIT-yellow)
+
 ---
 
 ## Overview
 
-NeuroTwin integrates multiple computational biology approaches into a single computational workflow:
+**NeuroTwin** is a computational systems-biology project designed to integrate molecular data analysis with mechanistic and machine-learning approaches for Alzheimer's disease research.
+
+The framework combines:
+
+* RNA-seq differential expression analysis
+* Functional and pathway enrichment
+* Protein–protein interaction analysis
+* Gene regulatory network construction
+* Master-regulator identification
+* Ordinary differential equation (ODE) modeling
+* Drug perturbation simulation
+* Machine-learning-based disease-state prediction
+* Digital-twin-style computational state integration
+
+The objective is to construct a reproducible computational representation of disease-associated molecular states and evaluate how hypothetical perturbations may influence the modeled system.
+
+> **Note:** NeuroTwin is a computational research framework. The simulations and perturbation results are hypothetical model outputs and should not be interpreted as clinical predictions or therapeutic recommendations.
+
+---
+
+## Research Workflow
 
 ```text
-GEO Transcriptomic Data
-          ↓
-RNA-seq Data Processing
-          ↓
+RNA-seq Data
+     │
+     ▼
+Quality Control & Preprocessing
+     │
+     ▼
 Differential Expression Analysis
-          ↓
-GO / KEGG / Reactome Enrichment
-          ↓
+     │
+     ├──────────────► Functional Enrichment
+     │                 ├── GO
+     │                 ├── KEGG
+     │                 └── Reactome
+     │
+     ▼
 Protein–Protein Interaction Network
-          ↓
+     │
+     ▼
 Gene Regulatory Network
-          ↓
-Disease-Associated Molecular Features
-          ↓
-ODE-Based Disease-State Model
-          ↓
-Machine-Learning State Modelling
-          ↓
-In-Silico Perturbation Simulation
-          ↓
-Integrated Digital-Twin Summary
-```
-
-The project is designed as a **computational disease-state modelling framework** rather than a clinically validated patient-specific digital twin.
-
----
-
-## Research Question
-
-Can transcriptomic and network-level molecular information be integrated with dynamic mathematical modelling and machine learning to characterize disease-associated molecular states and explore hypothetical perturbations in Alzheimer's disease?
-
----
-
-## Objectives
-
-The main objectives are to:
-
-1. Analyze transcriptomic data associated with Alzheimer's disease.
-2. Identify differentially expressed genes.
-3. Characterize enriched biological processes and pathways.
-4. Construct protein–protein interaction networks.
-5. Identify important regulatory genes and network features.
-6. Integrate molecular features into a dynamic ODE-based disease-state model.
-7. Apply machine learning to model relationships between simulated molecular states.
-8. Explore hypothetical perturbations using the dynamic model.
-9. Integrate the computational outputs into a consolidated disease-state summary.
-
----
-
-# Dataset
-
-The project uses publicly available transcriptomic data obtained from the **NCBI Gene Expression Omnibus (GEO)**.
-
-The analysis is based on the GEO dataset used by the project pipeline and compares disease-associated transcriptomic states with the corresponding reference group.
-
-### Data flow
-
-```text
-Public GEO Dataset
-       ↓
-Expression Matrix
-       ↓
-Data Processing
-       ↓
-Differential Expression
-       ↓
-Downstream Systems-Level Analysis
+     │
+     ▼
+Master Regulator Identification
+     │
+     ▼
+Mechanistic ODE Model
+     │
+     ├──────────────► Drug Perturbation
+     │
+     ▼
+Machine Learning
+     │
+     ├── Disease-state prediction
+     ├── Feature importance
+     └── Model validation
+     │
+     ▼
+Integrated NeuroTwin Computational State
 ```
 
 ---
 
-# Computational Workflow
+## Computational Modules
 
-## 1. Transcriptomic Analysis
+### 1. Transcriptomic Analysis
 
-The transcriptomic component identifies genes whose expression differs between the analyzed conditions.
+RNA-seq data are processed to identify genes associated with the modeled Alzheimer's disease state.
 
-### Methods
+**Methods include:**
 
-* Expression matrix processing
 * Differential expression analysis
-* DESeq2
-* Principal component analysis (PCA)
-* MA plot
-* Volcano plot
+* Normalized expression analysis
+* PCA
+* MA plots
+* Volcano plots
 
-### PCA
+### 2. Functional Enrichment
 
-Principal component analysis was used to visualize the overall structure and separation of the analyzed transcriptomic samples.
+Significant genes are investigated using multiple pathway resources:
 
-![PCA of transcriptomic samples](figures/Figure1_PCA.png)
+* Gene Ontology Biological Process
+* KEGG
+* Reactome
 
-### MA Plot
+### 3. Network Biology
 
-The MA plot summarizes the relationship between average gene expression and differential expression between the analyzed conditions.
+The project integrates molecular interaction and regulatory information to identify important genes and regulatory relationships.
 
-![MA plot of differential expression](figures/Figure2_MA.png)
+**Outputs include:**
 
-### Volcano Plot
+* PPI network
+* Gene regulatory network
+* Hub genes
+* Master regulators
+* Network edge tables
 
-The volcano plot visualizes the statistical significance and magnitude of differential expression across analyzed genes.
+### 4. Dynamical Systems Modeling
 
-![Volcano plot of differentially expressed genes](figures/Figure3_Volcano.png)
+An ODE-based model represents interactions between major disease-associated state variables:
 
----
+* Amyloid
+* Microglia
+* IL-6
+* NF-κB
+* Glymphatic function
+* Neuronal state
 
-# 2. Functional Enrichment Analysis
+The model simulates the evolution of the computational disease state over time.
 
-Differentially expressed genes are investigated using functional enrichment analysis.
+### 5. Perturbation Simulation
 
-The workflow examines biological interpretation through:
+A hypothetical NF-κB-targeted perturbation is simulated to investigate how altering inflammatory signaling affects the modeled system.
 
-* Gene Ontology (GO)
-* KEGG pathways
-* Reactome pathways
+The perturbation is computational only and is **not a prediction of clinical drug efficacy**.
 
-The purpose is to identify biological processes and molecular pathways associated with the transcriptomic alterations.
+### 6. Machine Learning
 
-Enrichment results are stored under:
+A Random Forest regression model is trained on simulated molecular-state variables to estimate the modeled neuronal disease-state proxy.
+
+Current model evaluation:
+
+| Metric               |              Result |
+| -------------------- | ------------------: |
+| Test R²              |            0.999896 |
+| Test MAE             |            0.001348 |
+| Test RMSE            |            0.002171 |
+| Cross-validation R²  | 0.999867 ± 0.000048 |
+| Cross-validation MAE | 0.001460 ± 0.000230 |
+
+### 7. Digital Twin Integration
+
+The final module integrates:
+
+* ODE simulation
+* Perturbation simulation
+* Master regulators
+* Machine-learning features
+* Model-performance metrics
+
+into a structured computational disease-state representation.
+
+Outputs:
 
 ```text
-results/
-└── enrichment/
+results/digital_twin/digital_twin.json
+results/digital_twin/digital_twin_summary.csv
 ```
 
 ---
 
-# 3. Protein–Protein Interaction Network
+## Key Computational Results
 
-Protein interaction information is incorporated to investigate relationships between disease-associated genes and proteins.
+### Machine Learning
 
-The network analysis is used to investigate:
+The current model identifies the following variables as the most influential predictors:
 
-* highly connected genes
-* network structure
-* potential hub genes
-* relationships between molecular components
+1. Glymphatic
+2. Amyloid
+3. Microglia
+4. IL6
+5. NFKB
 
-Network outputs are stored under:
+The very high R² should be interpreted carefully because the machine-learning target is derived from the same simulated dynamical system. Therefore, these metrics demonstrate **model reconstruction of the simulated state**, rather than independent clinical prediction.
+
+### Perturbation Simulation
+
+The baseline simulation produced a final neuronal-state value of approximately:
 
 ```text
-results/
-└── ppi/
+Baseline:   0.2805
+Perturbed:  0.3117
+Change:     +0.0311
 ```
+
+This represents a **hypothetical computational response to the modeled perturbation**.
 
 ---
 
-# 4. Gene Regulatory Network
+## Selected Figures
 
-A gene regulatory network is constructed to investigate relationships between regulatory genes and downstream molecular components.
+### NeuroTwin Computational Workflow
 
-The GRN analysis is used to identify important regulators and network-level features that can be considered when interpreting the disease-associated molecular state.
+![NeuroTwin Workflow](results/figures/Figure30_NeuroTwin_Workflow.png)
 
-Regulatory network outputs are incorporated into the downstream systems-level modelling workflow.
+### ODE Disease-State Simulation
 
----
-
-# 5. ODE-Based Disease-State Model
-
-A central component of NeuroTwin is an ordinary differential equation (ODE) model representing interacting disease-associated biological states.
-
-The current model contains six state variables representing:
-
-```text
-Amyloid
-Microglia
-IL-6
-NF-κB
-Glymphatic function
-Neuron state
-```
-
-The model is numerically integrated using:
-
-```text
-scipy.integrate.solve_ivp
-```
-
-The purpose of the model is to explore the **dynamic behavior of interacting biological states** under defined model parameters and initial conditions.
-
-### Model workflow
-
-```text
-Biological State Variables
-          ↓
-Interaction Equations
-          ↓
-ODE Numerical Integration
-          ↓
-Time-Dependent State Trajectories
-          ↓
-Disease-State Interpretation
-```
-
-### ODE Simulation
-
-![ODE-based disease-state simulation](results/figures/Figure5_ODE.png)
-
-### Important limitation
-
-The current ODE parameters and initial conditions are defined computationally within the model. They are **not estimated from individual patient measurements**.
-
-Therefore, this implementation should be interpreted as a:
-
-> **mechanistic disease-state simulation framework**
-
-rather than a clinically validated or patient-specific digital twin.
-
----
-
-# 6. Machine-Learning Disease-State Modelling
-
-Machine learning is used to examine relationships between simulated molecular state variables.
-
-The current implementation uses:
-
-```text
-Random Forest Regression
-```
-
-The model uses simulated state variables as predictors and models a neuron-related disease-state quantity.
-
-Feature importance is calculated to identify which simulated variables contribute most strongly to the fitted model.
-
-### Machine-learning workflow
-
-```text
-ODE Simulation
-      ↓
-Simulated State Variables
-      ↓
-Feature Preparation
-      ↓
-Random Forest Regression
-      ↓
-Feature Importance
-      ↓
-Disease-State Modelling
-```
-
-### Feature Importance
-
-![Feature importance from Random Forest modelling](results/figures/Figure7_FeatureImportance.png)
-
-### Important limitation
-
-The current implementation uses the available simulated data for model fitting and does not yet provide an independent train/test evaluation or cross-validation framework.
-
-Therefore, the current machine-learning component is described as:
-
-> **machine-learning disease-state modelling**
-
-rather than a clinically validated predictive model.
-
-Future development will include:
-
-* train/test separation
-* k-fold cross-validation
-* independent evaluation
-* appropriate regression metrics
-* comparison with alternative models
-
----
-
-# 7. In-Silico Perturbation / Drug Simulation
-
-The project includes a computational perturbation module that modifies selected parameters of the ODE system to explore hypothetical changes in the modeled disease state.
-
-The simulation compares:
-
-```text
-Baseline Model
-      vs
-Perturbed Model
-```
-
-The current perturbation represents a **hypothetical in-silico intervention**.
-
-It should therefore not be interpreted as experimental drug efficacy or clinical drug-response prediction.
-
-The purpose is to demonstrate how perturbing model parameters can influence the simulated disease-state trajectory.
+![ODE Simulation](results/figures/Figure5_ODE.png)
 
 ### Drug Perturbation Simulation
 
-![In-silico drug perturbation simulation](results/figures/Figure6_DrugSimulation.png)
+![Drug Simulation](results/figures/Figure6_DrugSimulation.png)
+
+### Machine-Learning Feature Importance
+
+![Feature Importance](results/figures/Figure7_FeatureImportance.png)
+
+### Actual vs Predicted
+
+![Actual vs Predicted](results/figures/Figure13_Actual_vs_Predicted.png)
+
+### Gene Regulatory Network
+
+![Gene Regulatory Network](results/figures/Figure21_GRN.png)
+
+### Master Regulators
+
+![Master Regulators](results/figures/Figure22_MasterRegulators.png)
+
+### Digital Twin Summary
+
+![Digital Twin Summary](results/figures/Figure23_DigitalTwinSummary.png)
 
 ---
 
-# 8. Integrated Digital-Twin Representation
-
-The final integration step combines outputs from multiple computational components, including:
+## Repository Structure
 
 ```text
-Machine Learning
-       +
-Feature Importance
-       +
-ODE Simulation
-       +
-Perturbation Simulation
-       +
-Regulatory Information
-       ↓
-Integrated Disease-State Summary
-```
-
-The pipeline generates machine-readable outputs including:
-
-```text
-digital_twin.json
-digital_twin_summary.csv
-```
-
-These outputs provide a consolidated representation of the modeled disease state and simulated perturbation.
-
-### Current scope
-
-The current implementation represents a **research prototype for computational disease-state modelling**.
-
-It is not intended to represent a clinically validated digital twin, patient-specific clinical decision-support system, or experimentally validated drug-response predictor.
-
----
-
-# Key Results and Visual Outputs
-
-The current repository contains figures generated directly from the computational workflow.
-
-### Transcriptomic analysis
-
-* PCA
-* MA plot
-* Volcano plot
-
-### Dynamic modelling
-
-* ODE-based disease-state simulation
-
-### Machine learning
-
-* Random Forest feature importance
-
-### Perturbation analysis
-
-* Baseline versus perturbed disease-state simulation
-
-### Integrated outputs
-
-* Digital-twin JSON representation
-* Digital-twin summary table
-
----
-
-# Repository Structure
-
-```text
-Neurotwin-Digital-Twin/
+Neurotwin/
 │
 ├── data/
-│   └── Raw and processed data
-│
-├── R/
-│   └── R-based analysis scripts
+│   ├── metadata/
+│   ├── raw/
+│   └── reference/
 │
 ├── scripts/
-│   └── Python analysis and modelling scripts
+│   ├── python/
+│   ├── R/
+│   ├── 06_regularnet.py
+│   ├── 08_ode_model.py
+│   ├── 09_ds.py
+│   ├── 10_ml.py
+│   ├── 11_digital_twin.py
+│   └── 12_visualization.py
+│
+├── R/
+│   ├── figure_module1.R
+│   ├── figure_module2.R
+│   ├── figure_module3.R
+│   ├── figure_module4.R
+│   ├── module5.R
+│   ├── module6.R
+│   └── theme.R
 │
 ├── results/
 │   ├── deseq2/
 │   ├── enrichment/
 │   ├── ppi/
-│   ├── network/
+│   ├── grn/
+│   ├── neuro_model/
+│   ├── simulation/
+│   ├── drug/
 │   ├── machine_learning/
+│   ├── digital_twin/
 │   └── figures/
 │
-├── figures/
-│   ├── Figure1_PCA.png
-│   ├── Figure2_MA.png
-│   └── Figure3_Volcano.png
-│
-├── config.py
 ├── environment.yml
 ├── requirements.txt
-├── README.md
-└── LICENSE
+├── LICENSE
+└── README.md
 ```
 
 ---
 
-# Software and Methods
+## Main Outputs
 
-| Component                | Method / Tool                      |
-| ------------------------ | ---------------------------------- |
-| Transcriptomics          | RNA-seq expression analysis        |
-| Differential expression  | DESeq2                             |
-| Dimensionality reduction | PCA                                |
-| Functional analysis      | GO / KEGG / Reactome               |
-| Network biology          | PPI network analysis               |
-| Regulatory analysis      | Gene regulatory network            |
-| Machine learning         | Random Forest Regression           |
-| Dynamic modelling        | Ordinary Differential Equations    |
-| Numerical integration    | `scipy.integrate.solve_ivp`        |
-| Programming              | Python, R                          |
-| Data analysis            | NumPy, pandas                      |
-| Machine learning         | scikit-learn                       |
-| Scientific computing     | SciPy                              |
-| Visualization            | Matplotlib / R visualization tools |
+### Transcriptomics
+
+```text
+results/deseq2/
+```
+
+Contains differential-expression and normalized-expression results.
+
+### Enrichment
+
+```text
+results/enrichment/
+```
+
+Contains:
+
+* GO Biological Process
+* KEGG
+* Reactome
+* Significant gene lists
+
+### PPI Network
+
+```text
+results/ppi/
+```
+
+Contains:
+
+* Hub genes
+* Network edges
+* GraphML network
+
+### Gene Regulatory Network
+
+```text
+results/grn/
+```
+
+Contains:
+
+* Regulatory edges
+* GraphML network
+* Master regulators
+
+### Dynamical Modeling
+
+```text
+results/simulation/
+results/drug/
+```
+
+Contains baseline and perturbation simulation outputs.
+
+### Machine Learning
+
+```text
+results/machine_learning/
+```
+
+Contains:
+
+* Disease-state predictions
+* Feature importance
+* Model metrics
+* Trained Random Forest model
+
+### Digital Twin
+
+```text
+results/digital_twin/
+```
+
+Contains the integrated computational disease-state summary.
 
 ---
 
-# Reproducibility
+## Reproducibility
 
-## Python Environment
+### Environment
 
-The project provides environment specifications for reproducible installation.
-
-### Conda
+Create the project environment using:
 
 ```bash
 conda env create -f environment.yml
-conda activate neurotwin
+conda activate neurotwin-r
 ```
 
-If the environment already exists:
-
-```bash
-conda env update -f environment.yml
-```
-
-### Python Requirements
-
-Alternatively:
+Or install the Python dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
----
+### Run the core pipeline
 
-# Running the Pipeline
-
-The analysis scripts are organized sequentially.
-
-A typical workflow is:
-
-```text
-01 → Data acquisition / preparation
-02 → Transcriptomic analysis
-03 → Differential expression
-04 → Functional enrichment
-05 → Network analysis
-06 → Regulatory analysis
-07 → Feature preparation
-08 → ODE disease-state modelling
-09 → Perturbation simulation
-10 → Machine-learning modelling
-11 → Digital-twin integration
+```bash
+python scripts/08_ode_model.py
+python scripts/09_ds.py
+python scripts/10_ml.py
+python scripts/12_visualization.py
+python scripts/11_digital_twin.py
 ```
 
-The exact script names, inputs, and dependencies should be checked in the `scripts/` directory before execution because individual modules may require specific intermediate files.
+Generated outputs are written automatically to the `results/` directory.
 
 ---
 
-# Key Outputs
+## Technologies
 
-## Transcriptomic Analysis
-
-```text
-PCA
-MA plot
-Volcano plot
-Differential expression results
-```
-
-## Functional Analysis
-
-```text
-GO enrichment
-KEGG enrichment
-Reactome enrichment
-```
-
-## Network Analysis
-
-```text
-PPI network
-Hub genes
-Gene regulatory relationships
-```
-
-## Dynamic Modelling
-
-```text
-ODE trajectories
-Baseline simulation
-Perturbation simulation
-```
-
-## Machine Learning
-
-```text
-Feature importance
-Model predictions
-Disease-state modelling outputs
-```
-
-## Integrated Outputs
-
-```text
-digital_twin.json
-digital_twin_summary.csv
-```
+| Category           | Tools              |
+| ------------------ | ------------------ |
+| Programming        | Python, R, Bash    |
+| Transcriptomics    | DESeq2             |
+| Statistics         | R, Python          |
+| Network Biology    | PPI / GRN analysis |
+| Dynamical Modeling | SciPy ODE solver   |
+| Machine Learning   | scikit-learn       |
+| Data Processing    | pandas, NumPy      |
+| Visualization      | Matplotlib, R      |
+| Reproducibility    | Conda, Git         |
 
 ---
 
-# Scientific Interpretation
+## Scientific Scope
 
-The main contribution of NeuroTwin is the integration of multiple computational layers rather than relying on a single analysis method.
+NeuroTwin demonstrates how multiple computational approaches can be integrated into a single systems-biology workflow:
 
-```text
-Transcriptomics
-      ↓
-Molecular Interpretation
-      ↓
-Network Biology
-      ↓
-Dynamic Modelling
-      ↓
-Machine Learning
-      ↓
-Perturbation Analysis
-```
+**Transcriptomics → Networks → Mechanistic Modeling → Perturbation → Machine Learning → Digital Twin**
 
-This provides a framework for exploring how molecular alterations can be represented as interacting dynamic states.
-
-The current implementation demonstrates the feasibility of connecting transcriptomic and systems-level analyses with mathematical simulation and computational perturbation.
+The project is intended as a computational research and portfolio framework for exploring disease mechanisms and systems-level modeling.
 
 ---
 
-# Limitations
+## Limitations
 
-The current implementation is a computational research prototype and has several limitations.
+This project should be interpreted as a **computational proof-of-concept**.
 
-### 1. Patient-Specific Modelling
+Important limitations include:
 
-The current ODE model is not parameterized using individual patient measurements.
-
-### 2. Model Parameter Estimation
-
-The ODE parameters are currently defined within the computational model rather than estimated through systematic parameter fitting against experimental longitudinal data.
-
-### 3. Machine-Learning Validation
-
-The current machine-learning module does not yet include an independent test set or cross-validation.
-
-### 4. Perturbation Validation
-
-The perturbation experiments are computational simulations and do not represent experimentally validated drug responses.
-
-### 5. Clinical Translation
-
-The framework is not currently intended for clinical diagnosis, prognosis, or treatment selection.
-
-These limitations define the current project as a **proof-of-concept computational systems-biology framework**.
+* ODE parameters are model assumptions rather than experimentally fitted patient parameters.
+* The machine-learning target is derived from the simulated system.
+* Perturbation simulations represent hypothetical interventions.
+* The framework does not provide clinical diagnosis or treatment recommendations.
+* Independent experimental or clinical validation is required before biological or therapeutic conclusions can be drawn.
 
 ---
 
-# Future Development
+## Future Development
 
-Planned improvements include:
+Planned extensions include:
 
-* [ ] Patient-specific parameter estimation
-* [ ] Parameter sensitivity analysis
-* [ ] ODE parameter optimization
-* [ ] Train/test separation for machine learning
-* [ ] k-fold cross-validation
-* [ ] Independent model evaluation
-* [ ] Additional disease-state biomarkers
-* [ ] More rigorous perturbation modelling
-* [ ] Integration of longitudinal biological measurements
-* [ ] External validation using independent datasets
-* [ ] Improved uncertainty quantification
-* [ ] Comparison of alternative dynamic modelling approaches
+* Multi-omics integration
+* Patient-specific molecular states
+* Parameter estimation from experimental data
+* Bayesian model calibration
+* More biologically constrained regulatory networks
+* External validation datasets
+* Multi-tissue modeling
+* Personalized perturbation analysis
+* Interactive digital-twin visualization
 
 ---
 
-# Research Significance
-
-NeuroTwin demonstrates an integrated approach to computational systems biology by connecting:
-
-**omics data → molecular networks → dynamic modelling → machine learning → perturbation analysis**
-
-The framework provides a foundation for future development of more data-driven and patient-specific disease modelling systems.
-
----
-
-# Technologies
-
-```text
-Python
-R
-DESeq2
-pandas
-NumPy
-scikit-learn
-SciPy
-Network analysis
-GEO
-GO / KEGG / Reactome
-ODE modelling
-Machine learning
-```
-
----
-
-# Project Status
-
-**Status: Research Prototype / MSc Bioinformatics Project**
-
-The current implementation demonstrates the integration of transcriptomic analysis, network biology, dynamic modelling, machine learning, and computational perturbation analysis.
-
-The framework is intended for research and educational purposes and requires further validation before any clinical or therapeutic interpretation.
-
----
-
-# Author
+## Author
 
 **Abinaya**
 
 Integrated MSc Bioinformatics
 
----
-
-# License
-
-This project is released under the license included in this repository.
+This repository documents an independent computational systems-biology project integrating transcriptomics, network biology, dynamical modeling, machine learning, and digital-twin concepts.
 
 ---
 
-## Disclaimer
+## License
 
-This repository contains computational research and simulation methods.
+This project is released under the **MIT License**.
 
-The results and perturbation simulations should not be interpreted as clinical predictions, medical advice, or experimentally validated therapeutic recommendations.
